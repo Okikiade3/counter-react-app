@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Poppins, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("https://images.unsplash.com/photo-1710438399422-2fca27686bcd?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGFyayUyMGFic3RyYWN0fGVufDB8fDB8fHww&ixlib=rb-4.1.0&q=60&w=3000&utm_source=chatgpt.com");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    transition: 0.3s ease;
+}
+
+.container {
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+h1 {
+    padding: 14px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+#count {
+    font-size: 60px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+button {
+    margin: 8px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: transform 0.4s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#increaseBtn { 
+    background-color: green; 
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+     padding: 10px;
+}
+
+#decreaseBtn {
+    background-color: red;
+    color: white; 
+    font-weight: bold;
+    text-transform: capitalize;
+     padding: 10px;
+}
+
+#resetBtn { 
+    background-color: gray; 
+    color: white; 
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+#increaseBy { 
+    background-color: limegreen; 
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;  
+    margin: 28px; 
+}
+
+#decreaseBy {
+    background-color: orangered;
+    color: white; 
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 28px;
+}
+
+
+/* 📱 Mobile Screens (Small Phones: 320px – 480px) */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    #count {
+        font-size: 60px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+}
+
+/* 📱 Medium Phones (480px – 768px) */
+@media (max-width: 768px) {
+    .container {
+        width: 70%;
+        padding: 30px;
+    }
+
+    #count {
+        font-size: 70px;
+    }
+
+    button {
+        font-size: 17px;
+    }
+}
+
+/* 📱 Tablets (768px – 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        width: 60%;
+    }
+}
+/* 💻 Laptops (1024px – 1440px) */
+@media (max-width: 1440px) {
+    .container {
+        width: 90%;
+    }
+}     
+ 
+
+
+
+
+
+
+
+
+
